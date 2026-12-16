@@ -1,1 +1,1 @@
-My first GitHub Project. Hello from my first Git push! Join me on GitHub.
+My first GitHub Project. Hello from my first Git push! Join me on GitHub and lets walk through it.
